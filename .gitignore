@@ -1,0 +1,12 @@
+# Local design spec - kept out of the public repository.
+DESIGN.md
+
+# Windows / macOS noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs and Rainmeter packaging artifacts
+*.log
+*.rmskin
